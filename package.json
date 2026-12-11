@@ -1,7 +1,7 @@
 {
   "name": "image-tools",
-  "version": "1.0.0",
-  "description": "Convert website images to WebP, resize them for srcset, and keep only the photographer's own credit.",
+  "version": "1.1.0",
+  "description": "Convert website images to WebP, resize and crop them, find their originals, and keep only the photographer's own credit.",
   "main": "index.js",
   "bin": {
     "image-tools": "bin/image-tools.js"
