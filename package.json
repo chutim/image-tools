@@ -1,0 +1,22 @@
+{
+  "name": "image-tools",
+  "version": "1.0.0",
+  "description": "Convert website images to WebP, resize them for srcset, and keep only the photographer's own credit.",
+  "main": "index.js",
+  "bin": {
+    "image-tools": "bin/image-tools.js"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "bin/"
+  ],
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "exif-reader": "^2.0.3",
+    "sharp": "^0.35.5"
+  }
+}
